@@ -17,7 +17,7 @@ apply plugin: 'maven-publish'
 apply plugin: 'signing'
 
 group = 'com.eclipsesource.j2v8'
-version = System.getenv('J2V8_FULL_VERSION') ?: '6.4.0'
+version = System.getenv('J2V8_FULL_VERSION') ?: '6.4.1'
 
 base {
     archivesName = 'j2v8'
