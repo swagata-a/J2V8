@@ -34,6 +34,16 @@ jobs:
     - name: Assemble J2V8 Android Multi-Architecture AAR Package
       run: python3 build.py -t android -a arm64 j2v8package --keep-native-libs --docker
 
+    - name: Generate Maven Repository Artifacts
+      run: ./gradlew publishAllPublicationsToLocalRepoRepository
+
+    - name: Deploy Maven Repository to mvn-repo Branch
+      uses: peaceiris/actions-gh-pages@v4
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./build/mvn-repo
+        publish_branch: mvn-repo
+
     - name: Create GitHub Release and Upload AAR Asset
       uses: softprops/action-gh-release@v2
       with:

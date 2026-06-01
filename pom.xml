@@ -10,7 +10,7 @@
 
   <groupId>com.eclipsesource.j2v8</groupId>
   <artifactId>j2v8</artifactId>
-  <version>6.4.3</version>
+  <version>6.4.4</version>
   <packaging>pom</packaging>
 
   <name>j2v8</name>
