@@ -35,7 +35,7 @@ jobs:
       run: python3 build.py -t android -a arm64 j2v8package --keep-native-libs --docker
 
     - name: Generate Maven Repository Artifacts
-      run: ./gradlew publishAllPublicationsToLocalRepoRepository
+      run: ./gradlew publishAllPublicationsToLocalRepoRepository -x sign
 
     - name: Deploy Maven Repository to mvn-repo Branch
       uses: peaceiris/actions-gh-pages@v4
